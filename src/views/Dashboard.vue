@@ -831,7 +831,7 @@ import { useRouter } from 'vue-router'
 Chart.register(...registerables)
 
 const router = useRouter()
-const BASE_URL = 'http://192.168.1.187:8089/yj'
+const BASE_URL = 'http://192.168.101.187:8089/yj'
 
 const username = ref(localStorage.getItem('username') || '管理员')
 const userRole = ref(localStorage.getItem('userRole') || 'manager')

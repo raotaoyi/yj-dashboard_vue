@@ -32,7 +32,7 @@ const login = async () => {
   }
 
     // 2. POST 调用后端登录接口
-   await axios.post('http://192.168.1.187:8089/yj/user/login', {
+   await axios.post('http://192.168.101.187:8089/yj/user/login', {
      username: username.value,
    })
 
